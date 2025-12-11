@@ -23,6 +23,10 @@ Offset | Bytes | Data Type | Parameter | Remarks
 16-19 | 4 | f32 | Frequency |  
 20-23 | 4 | u32 | Repetitions |  
 
+## Formula behind spin and speed settings
+Top wheel rpm    = 970 + (630.5 x Speed) + (342 x Spin)
+
+Bottom wheel rpm = 970 + (630.5 x Speed) - (342 x Spin)
 
 
 
