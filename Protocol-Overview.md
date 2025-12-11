@@ -30,6 +30,13 @@ Bottom wheel rpm = 970 + (630.5 x Speed) - (342 x Spin)
 
 Online converter: [Converter](https://olanga.github.io/testnova/converter.html)
 
+## Calibration
+
+Left/right calibration changes drop point values by 1 or -1
+
+Up/down calibration changes height settings values by. -1 or 1
+
+
 
 
 
