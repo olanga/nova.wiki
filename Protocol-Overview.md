@@ -36,6 +36,10 @@ Left/right calibration changes drop point values by 1 or -1
 
 Up/down calibration changes height settings values by. -1 or 1
 
+## Drop point coverage 
+
+It has no influence on commands being sent to the robot.
+
 
 
 
