@@ -28,6 +28,8 @@ Top wheel rpm    = 970 + (630.5 x Speed) + (342 x Spin)
 
 Bottom wheel rpm = 970 + (630.5 x Speed) - (342 x Spin)
 
+Online converter: [Converter](https://olanga.github.io/testnova/converter.html)
+
 
 
 
