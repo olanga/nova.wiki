@@ -7,11 +7,12 @@ See also [smee](https://github.com/smee/nova-s-custom-drills/wiki/Pongbot-Nova-S
 Offset | Bytes | Data Type | Value / Description
 -- | -- | -- | --
 0 | 1 | Hex | 0x81 Starts new custom drill, 84 change within running drill (without bytes 33445566)
-1-2 | 2 | u16 | Packet LengthCalculated as: 4+(Count×24).
-3 | 1 | Hex | Mode Type 0x00 (Time), 0x01 (Combos), 0x03 endless, calibration
-4 | 1 | Hex | Time / time in minutes / number of combos, 00 in mode 03
-5 | 1 | Hex | always 00 ? purpose unknown unknown
-6 | 1 | Hex | Mode (Seq/Rand)0x00 = Sequential0x01 = Random
+1 | 1 | - | Packet length calculated as: 4+(Count×24)
+2 | 1 | - | level?
+3 | 1 | Hex | Mode Type: 00 (Time), 01 (Combos), 03 endless, calibration
+4 | 1 | Hex | time in minutes or number of combos depending on the mode, 00 in mode 03
+5 | 1 | Hex | 00 normal, 01 mirror (left/right hand)
+6 | 1 | Hex | 00 - sequential, 01 - random
 
 ## Table 2: Payload Breakdown (24 Bytes per Ball)
 Offset | Bytes | Data Type | Parameter | Remarks
@@ -29,6 +30,10 @@ Top wheel rpm    = 970 + (630.5 x Speed) + (342 x Spin)
 Bottom wheel rpm = 970 + (630.5 x Speed) - (342 x Spin)
 
 Online converter: [Converter](https://olanga.github.io/testnova/converter.html)
+
+## Levels
+
+Enabling "Level 2" applies a 1.2x multiplier to the RPM of both motors for every shot in the sequence. Height and Drop stay identical.
 
 ## Calibration
 
