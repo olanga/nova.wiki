@@ -2,7 +2,7 @@
 
 See also [smee](https://github.com/smee/nova-s-custom-drills/wiki/Pongbot-Nova-S-%E2%80%90-Reverse-engineering-of-bluetooth-protocol#custom-drill-command)
 
-## Table 1: Header Breakdown
+## Table 1: Header Breakdown (7 bytes)
 
 Offset | Bytes | Data Type | Value / Description
 -- | -- | -- | --
