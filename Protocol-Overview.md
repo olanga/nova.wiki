@@ -11,7 +11,7 @@ Offset | Bytes | Data Type | Value / Description
 2 | 1 | - | 00 - level 1, 02 - level 2 ?
 3 | 1 | Hex | Mode Type: 00 (Time), 01 (Combos), 03 endless, calibration
 4 | 1 | Hex | time in minutes or number of combos depending on the mode, 00 in mode 03
-5 | 1 | Hex | 00 normal, 01 mirror (left/right hand)
+5 | 1 | Hex | 00 normal, 01 mirror (right/left hand)
 6 | 1 | Hex | 00 - sequential, 01 - random
 
 ## Table 2: Payload Breakdown (24 Bytes per Ball)
