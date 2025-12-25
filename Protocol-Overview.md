@@ -1,4 +1,4 @@
-# Protocol Overview - probable
+# Protocol Overview
 
 See also [smee](https://github.com/smee/nova-s-custom-drills/wiki/Pongbot-Nova-S-%E2%80%90-Reverse-engineering-of-bluetooth-protocol#custom-drill-command)
 
