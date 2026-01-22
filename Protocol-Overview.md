@@ -45,7 +45,32 @@ Up/down calibration changes height settings values by. -1 or 1
 
 It has no influence on commands being sent to the robot.
 
+## Speed to spin dependency
 
+Speed | Max Spin
+-- | --
+0 | 2
+0.5 | 3
+1 | 4
+1.5 | 5
+2 | 6
+2.5 | 7
+3 | 8
+3.5 | 9
+4 | 10
+4.5 | 10
+5 | 9
+5.5 | 8
+6 | 8
+6.5 | 7
+7 | 6
+7.5 | 5
+8 | 4
+8.5 | 3
+9 | 2
+9.5 | 1
+10 | 0
 
+</body></html>
 
 
