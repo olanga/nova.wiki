@@ -45,31 +45,31 @@ Up/down calibration changes height settings values by. -1 or 1
 
 It has no influence on commands being sent to the robot.
 
-## Speed to spin dependency, Spinsight measured rps and km/s
+## Speed to spin dependency, Spinsight measured rps and km/s (backspin)
 
 Speed | Max Spin | rps | km/h
 -- | -- | -- | --
 0 | 2 | -- | --
 0.5 | 3 | -- | --
 1 | 4 | -- | --
-1.5 | 5 | -- | --
-2 | 6 | -- | --
-2.5 | 7 | -- | --
-3 | 8 | -- | --
-3.5 | 9 | -- | --
-4 | 10 | -- | --
-4.5 | 10 | -- | --
-5 | 9 | -- | --
-5.5 | 8 | -- | --
-6 | 8 | -- | --
-6.5 | 7 | -- | --
-7 | 6 | -- | --
-7.5 | 5 | -- | --
-8 | 4 | -- | --
-8.5 | 3 | -- | --
-9 | 2 | -- | --
-9.5 | 1 | -- | --
-10 | 0 | -- | --
+1.5 | 5 | 28 | 13
+2 | 6 | 36 | 17
+2.5 | 7 | 43 | 19
+3 | 8 | 52 | 20
+3.5 | 9 | 56 | 23
+4 | 10 | 61 | 24
+4.5 | 10 | 66 | 25
+5 | 9 | 59 | 29
+5.5 | 8 | 53 | 29
+6 | 8 | 53 | 33
+6.5 | 7 | 46 | 34
+7 | 6 | 42 | 36
+7.5 | 5 | 33 | 39
+8 | 4 | 28 | 40
+8.5 | 3 | 21 | 42
+9 | 2 | 16 | 46
+9.5 | 1 | 13 | 47
+10 | 0 | 0 | 48
 
 ## Predefined drills, Spinsight measured rps and km/s
 
