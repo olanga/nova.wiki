@@ -71,6 +71,20 @@ Speed | Max Spin | rps | km/h
 9.5 | 1 | -- | --
 10 | 0 | -- | --
 
+## Predefined drills, Spinsight measured rps and km/s
+
+Drill | Level | rps | km/h
+-- | -- | -- | --
+Push | 1 | 13 | 14
+Push | 2 | 19 | 14
+Push | 3 | 26 | 14
+Drive | 1 | 13 | 19
+Drive | 2 | 13 | 19
+Drive | 3 | 13 | 19
+Loop | 1 | 19 | 17
+Loop | 2 | 26 | 16
+Loop | 3 | 32 | 17
+
 </body></html>
 
 
