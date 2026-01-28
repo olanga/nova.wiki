@@ -1,7 +1,19 @@
-All tests were done from position 7 and all balls were landing on the table.<br>
-<br>
-<b><span style="font-size: 15px">Backspin serve parallel</span></b><br>
-<div class="bbTable">
+## Predefined drills, Spinsight measured rps and km/h
+
+Drill | Level | rps | km/h
+-- | -- | -- | --
+Push | 1 | 13 | 14
+Push | 2 | 19 | 14
+Push | 3 | 26 | 14
+Drive | 1 | 13 | 19
+Drive | 2 | 13 | 19
+Drive | 3 | 13 | 19
+Loop | 1 | 19 | 17
+Loop | 2 | 26 | 16
+Loop | 3 | 32 | 17
+
+## Backspin serve parallel
+All tests were done from position 7 and all balls were landing on the table.
 
 Speed | Spin | Height | Drop | Speed km/h | Spin rps
 -- | -- | -- | -- | -- | --
@@ -11,8 +23,8 @@ Speed | Spin | Height | Drop | Speed km/h | Spin rps
 2 | 4 | -30 | 7 | 12 | 11
 2 | 5 | -35 | 7 | 12 | 21
 
-<b><span style="font-size: 15px">Backspin serve diagonal</span></b><br>
-<div class="bbTable">
+## Backspin serve diagonal
+All tests were done from position 7 and all balls were landing on the table.
 
 Speed | Spin | Height | Drop | Speed km/h | Spin rps
 -- | -- | -- | -- | -- | --
@@ -27,10 +39,8 @@ Speed | Spin | Height | Drop | Speed km/h | Spin rps
 3 | 7 | -35 | -7 | 14 | 31
 3 | 8 | -35 | -7 | 16 | 36
 
-</div>
-
-<b><span style="font-size: 15px">Backspin shot diagonal</span></b><br>
-<div class="bbTable">
+## Backspin shot diagonal
+All tests were done from position 7 and all balls were landing on the table.
 
 Speed | Spin | Height | Drop | Speed km/h | Spin rps
 -- | -- | -- | -- | -- | --
@@ -75,7 +85,6 @@ Speed | Spin | Height | Drop | Speed km/h | Spin rps
 3 | 8 | 35 | -7 | 20 | 50
 3.5 | 8.5 | 25 | -7 | 20 | 55
 
-</div>
 
 
 
