@@ -1,4 +1,4 @@
-## Speed to spin dependency, Spinsight  rps and km/h
+## Speed to max spin dependency, Spinsight rps and km/h
 
 Speed | Max Spin | rps | km/h
 -- | -- | -- | --
