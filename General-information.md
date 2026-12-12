@@ -2,7 +2,7 @@
 
 See also [smee](https://github.com/smee/nova-s-custom-drills/wiki/Pongbot-Nova-S-%E2%80%90-Reverse-engineering-of-bluetooth-protocol#custom-drill-command) for the login (handshake) and the original captures.
 
-Tested with: serial O38250600071, hardware V01, firmware 30.0.5-30.0.6 (December 2026, test page `proto-test.html` in olanga/testnova3). Entries marked *(smee)* come from smee's notes and were not tested here; *(?)* means not confirmed.
+Tested with: firmware 30.0.5-30.0.6 . Entries marked *(smee)* come from smee's notes and were not tested here; *(?)* means not confirmed.
 
 ## Commands (phone → robot)
 
